@@ -1,4 +1,8 @@
-const API_KEY = "d1614339c8a2c46d4a23d74ccd5bbbbc";
+// TMDB API key is read from an environment variable so it is never committed
+// to source control. Set REACT_APP_TMDB_API_KEY in a local .env file
+// (see .env.example) — Create React App only exposes vars prefixed with
+// REACT_APP_ to client code.
+const API_KEY = process.env.REACT_APP_TMDB_API_KEY;
 
 const requests = {
   fetchTrending: `trending/all/week?api_key=${API_KEY}&language=en-US`,
