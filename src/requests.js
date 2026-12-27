@@ -1,4 +1,6 @@
-const API_KEY = "d1614339c8a2c46d4a23d74ccd5bbbbc";
+// Set VITE_TMDB_API_KEY in a local .env file (see .env.example).
+// Vite puts this value in the browser bundle, so it is visible to visitors.
+const API_KEY = import.meta.env.VITE_TMDB_API_KEY;
 
 const requests = {
   fetchTrending: `trending/all/week?api_key=${API_KEY}&language=en-US`,
